@@ -8,7 +8,6 @@ import org.openqa.selenium.safari.SafariDriver;
 
 public class WebDriverFactory {
 
-    //Task:
     //write a static method that takes a string parameter name: browserType
     //based on the value of parameter
     //it will setup the browser and
